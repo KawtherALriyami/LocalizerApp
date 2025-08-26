@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<accessability>internal</accessability><data id="3ab2e5d1-3f27-42d3-aa21-2006f7be17b1" name="NameRequired" xml:space="preserve">
+		<value>Name is required</value>
+		<comment/>
+	</data>
+	<data id="ba1a854e-e35b-4834-8259-5755f0a5ceff" name="EmailRequired" xml:space="preserve">
+		<value>Email is required</value>
+		<comment/>
+	</data>
+	<data id="74683dad-5392-4312-9789-457165e7a29d" name="EmailInvalid" xml:space="preserve">
+		<value>Emaill is Invalid</value>
+		<comment/>
+	</data>
+	<data id="3ae5fad0-7ea2-4598-996a-5c3673b6d0b2" name="PasswordRequired" xml:space="preserve">
+		<value>Password is Required</value>
+		<comment/>
+	</data>	<data id="664aba5c-e5b6-4edc-9835-e4c072911af2" name="ConfirmPasswordRequired" xml:space="preserve">
+		<value>Confirm Password isRequired</value>
+		<comment/>
+	</data>
+	<data id="927073d9-67e9-4dda-ad57-09766c7d5c15" name="PasswordsMismatch" xml:space="preserve">
+		<value>Passwords Not match</value>
+		<comment/>
+	</data></root>

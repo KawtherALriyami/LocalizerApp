@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<accessability>internal</accessability>
+	<data id="f1357860-426d-488b-89e7-26169b91ab5d" name="EmailRequired" xml:space="preserve">
+		<value>الايميل مطلوب</value>
+		<comment/>
+	</data>
+	<data id="3c24dbfc-6e6e-480e-b322-8b238839a4b8" name="NameRequired" xml:space="preserve">
+		<value>الاسم مطلوب</value>
+		<comment/>
+	</data>
+	<data id="e13250bc-2264-4bb7-905e-5d8032f06464" name="EmailInvalid" xml:space="preserve">
+		<value>الاسم مطلوب</value>
+		<comment/>
+	</data>
+	<data id="339ad92a-e3cb-4b3f-85ee-443693a10507" name="PasswordRequired" xml:space="preserve">
+		<value>الرقم السري مطلوب</value>
+		<comment/>
+	</data>
+	<data id="9d24653a-c8d4-4270-82e0-e29da792a6a9" name="PasswordMinLength" xml:space="preserve">
+		<value>الرقم السري يجب ان يكزن اكثر من 6</value>
+		<comment/>
+	</data>
+	<data id="ba049c01-7051-4cb8-aec0-9480e3d2871e" name="ConfirmPasswordRequired" xml:space="preserve">
+		<value>تأكيد الرقم السري</value>
+		<comment/>
+	</data>
+	<data id="2d219911-e423-486f-adde-205e9dae87c9" name="PasswordsMismatch" xml:space="preserve">
+		<value>الرقم السري غير صحيح</value>
+		<comment/>
+	</data>
+</root>
